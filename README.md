@@ -1,6 +1,6 @@
 # GRC Project Portfolio - Cierra Jennings
 
-Hands-on defensive cybersecurity GRC practice in risk assessment, control assessment, corrective action tracking and audit preparation for Meridian, a fictional 120-person logistics company.
+Defensive cybersecurity GRC case study for Meridian, a fictional 120-person logistics company. Explores NIST RMF concepts through offboarding, patch remediation, and vendor risk, linking NIST SP 800-53 findings to owners, deadlines, and verification plans.
 
 ## Projects
 
